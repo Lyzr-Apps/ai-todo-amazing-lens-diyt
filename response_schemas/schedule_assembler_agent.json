@@ -1,0 +1,27 @@
+{
+  "agent_name": "Schedule Assembler Agent",
+  "agent_id": "69a07e9773b17ba690631752",
+  "agent_type": "json",
+  "accessor": "json",
+  "has_module_outputs": false,
+  "response_schema": {
+    "schedule": [
+      {
+        "day": "string",
+        "date": "string",
+        "time_blocks": [
+          {
+            "start_time": "string",
+            "end_time": "string",
+            "task_title": "string",
+            "duration": "string",
+            "priority": "string",
+            "notes": "string"
+          }
+        ]
+      }
+    ],
+    "warnings": ["string"],
+    "summary": "string"
+  }
+}

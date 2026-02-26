@@ -1,0 +1,11 @@
+{
+  "nodes": [
+    {"id": "input_node", "type": "Input", "label": "Task List Input", "nodeCategory": "input"},
+    {"id": "schedule_assembler_agent", "type": "Agent", "label": "Schedule Assembler Agent", "nodeCategory": "agent"},
+    {"id": "output_node", "type": "Output", "label": "Optimized Schedule", "nodeCategory": "end"}
+  ],
+  "edges": [
+    {"source": "input_node", "target": "schedule_assembler_agent"},
+    {"source": "schedule_assembler_agent", "target": "output_node"}
+  ]
+}

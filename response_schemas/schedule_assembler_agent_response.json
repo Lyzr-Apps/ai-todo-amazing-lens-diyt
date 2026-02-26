@@ -1,0 +1,52 @@
+{
+  "agent_name": "Schedule Assembler Agent",
+  "agent_id": "69a07e9773b17ba690631752",
+  "description": "Analyzes all user tasks including deadlines, estimated durations, and priority levels to generate an optimized daily/weekly schedule with time blocks, ordering tasks by urgency and dependencies",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "schedule": [
+      {
+        "day": "string",
+        "date": "string",
+        "time_blocks": [
+          {
+            "start_time": "string",
+            "end_time": "string",
+            "task_title": "string",
+            "duration": "string",
+            "priority": "string",
+            "notes": "string"
+          }
+        ]
+      }
+    ],
+    "warnings": [
+      "string"
+    ],
+    "summary": "string"
+  },
+  "example_response": {
+    "schedule": [
+      {
+        "day": "sample string",
+        "date": "sample string",
+        "time_blocks": [
+          {
+            "start_time": "sample string",
+            "end_time": "sample string",
+            "task_title": "sample string",
+            "duration": "sample string",
+            "priority": "sample string",
+            "notes": "sample string"
+          }
+        ]
+      }
+    ],
+    "warnings": [
+      "sample string"
+    ],
+    "summary": "sample string"
+  }
+}
